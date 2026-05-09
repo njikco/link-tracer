@@ -1,0 +1,166 @@
+/* Estilos gerais do Link Tracker */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(circle at top, #1f2937, #0f172a 55%, #020617);
+  color: #e5e7eb;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 720px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.14);
+  color: #93c5fd;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+h1 {
+  margin-bottom: 14px;
+  font-size: 34px;
+  line-height: 1.15;
+  color: #f8fafc;
+}
+
+p {
+  margin-bottom: 16px;
+  color: #cbd5e1;
+  line-height: 1.65;
+}
+
+.notice {
+  margin: 22px 0;
+  padding: 16px;
+  border-left: 4px solid #38bdf8;
+  border-radius: 12px;
+  background: rgba(14, 165, 233, 0.1);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 12px;
+  background: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.button.secondary {
+  background: rgba(148, 163, 184, 0.15);
+  color: #e5e7eb;
+}
+
+.button.secondary:hover {
+  background: rgba(148, 163, 184, 0.24);
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  vertical-align: top;
+}
+
+th {
+  background: rgba(15, 23, 42, 0.9);
+  color: #bfdbfe;
+  font-size: 14px;
+}
+
+td {
+  color: #e2e8f0;
+  font-size: 14px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #94a3b8;
+}
+
+.footer-note {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .admin-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

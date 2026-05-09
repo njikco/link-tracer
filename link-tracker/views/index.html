@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link Tracker</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <span class="badge">Link Tracker</span>
+      <h1>Bem-vindo ao link {{ROUTE_ID}}</h1>
+      <p>
+        Esta é uma página de destino simples e transparente para links personalizados.
+      </p>
+
+      <div class="notice">
+        <strong>Aviso de transparência:</strong>
+        esta página registra dados técnicos básicos do acesso, como IP, navegador
+        usado e data/hora da visita. Esses dados são usados apenas para visualização
+        no painel administrativo deste exemplo.
+      </div>
+
+      <p>
+        Se desejar prosseguir, clique no botão abaixo para continuar para a URL padrão.
+      </p>
+
+      <div class="actions">
+        <button class="button" type="button" data-continue-url="{{REDIRECT_URL}}">
+          Continuar
+        </button>
+        <a class="button secondary" href="/admin">Ver painel admin</a>
+      </div>
+
+      <p class="footer-note">
+        Projeto demonstrativo com Node.js, Express e armazenamento em JSON.
+      </p>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>

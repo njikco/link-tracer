@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Admin - Link Tracker</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="admin-header">
+        <div>
+          <span class="badge">Admin</span>
+          <h1>Acessos registrados</h1>
+          <p>Total de registros: <strong>{{TOTAL_LOGS}}</strong></p>
+        </div>
+        <a class="button secondary" href="/">Voltar</a>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Rota acessada</th>
+              <th>IP</th>
+              <th>Navegador / User-Agent</th>
+              <th>Data/Hora</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{LOG_ROWS}}
+          </tbody>
+        </table>
+      </div>
+
+      <p class="footer-note">
+        Observação: este painel é simples e não possui autenticação. Em produção,
+        adicione login, controle de acesso e políticas de privacidade adequadas.
+      </p>
+    </section>
+  </main>
+</body>
+</html>

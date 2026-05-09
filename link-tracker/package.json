@@ -1,0 +1,20 @@
+{
+  "name": "link-tracker",
+  "version": "1.0.0",
+  "description": "Aplicação web transparente para registrar acessos em links personalizados usando Node.js e Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "link-tracker",
+    "logs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
